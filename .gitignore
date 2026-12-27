@@ -1,0 +1,11 @@
+# エクスポート結果 (個人の To Do データ。絶対にコミットしない)
+todo_export/
+raw.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
